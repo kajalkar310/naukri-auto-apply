@@ -1,0 +1,44 @@
+# Search criteria for the Naukri auto-apply agent.
+# Edit these to match what you want; the agent reads this file on every run.
+
+search:
+  # Base keyword for the role. Skills parsed from your resume are added on top.
+  role_keyword: "Java Developer"
+
+  # Experience filter (years). Naukri lets you filter by a single experience value;
+  # we use min for the filter and validate the posted range against [min, max].
+  experience_min: 6
+  experience_max: 8
+
+  # Salary filter in LPA (lakhs per annum). Naukri buckets salary; we request the
+  # bucket that covers this range and validate each job's posted CTC against it.
+  salary_min_lpa: 15
+  salary_max_lpa: 20
+
+  # Optional location filter. Leave empty for "anywhere in India".
+  locations: []        # e.g. ["Bengaluru", "Pune", "Remote"]
+
+  # How fresh the postings should be. Options Naukri supports: 1, 3, 7, 15, 30 (days).
+  freshness_days: 15
+
+matching:
+  # A job must match at least this many of your resume skills to be considered.
+  min_skill_matches: 3
+
+  # Fuzzy-match threshold (0-100) when comparing a resume skill to job text.
+  fuzzy_threshold: 85
+
+  # Hard skills the role must mention at least one of (safety net so we don't
+  # apply to unrelated "Java" results like JavaScript-only roles).
+  must_include_any: ["java", "spring", "spring boot", "microservices", "j2ee"]
+
+limits:
+  # Never apply to more than this many jobs in a single run.
+  max_applications_per_run: 15
+
+  # Stop scanning after this many search-result pages.
+  max_pages: 5
+
+  # Human-like delays (seconds) between actions, randomized within [min, max].
+  delay_between_actions: [2.5, 6.0]
+  delay_between_applies: [8.0, 20.0]

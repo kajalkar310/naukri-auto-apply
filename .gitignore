@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Secrets & state
+.env
+data/applied.json
+
+# Playwright
+playwright-report/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+Rahul Sharma
+Senior Java Developer | Bengaluru, India
+Email: rahul.sharma@example.com | Phone: +91-90000-00000
+
+SUMMARY
+Backend engineer with 7 years of experience designing and building scalable,
+cloud-native microservices for fintech and e-commerce platforms.
+
+SKILLS
+Languages & Core: Java (Java 11/17), Core Java, J2EE, Kotlin
+Frameworks: Spring, Spring Boot, Spring MVC, Spring Security, Hibernate, JPA
+Architecture: Microservices, REST APIs, GraphQL, Event-driven systems
+Messaging: Apache Kafka, RabbitMQ
+Datastores: MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch
+Cloud & DevOps: AWS, Docker, Kubernetes, Jenkins, CI/CD, Terraform
+Build & Test: Maven, Gradle, JUnit, Mockito
+Tools: Git, GitHub, Linux
+
+EXPERIENCE
+Senior Software Engineer — FinPay Technologies (2021 - Present)
+- Led a team building payment microservices on Spring Boot + Kafka, handling
+  2M+ transactions/day on AWS EKS (Kubernetes).
+- Cut API p99 latency 40% via Redis caching and query tuning on PostgreSQL.
+
+Software Engineer — ShopVerse (2018 - 2021)
+- Built order-management REST services with Spring MVC and Hibernate.
+- Introduced CI/CD with Jenkins and containerized services with Docker.
+
+EDUCATION
+B.E. Computer Science, 2018
